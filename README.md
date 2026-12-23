@@ -1,8 +1,10 @@
-# ClearCue AI: case study
+# RehearseTalk: case study
 
-ClearCue AI is an English speaking practice coach. You pick a topic, prepare for 30 seconds, speak for one to two minutes and get a report built from your own words. I build it alone. The source is private.
+*Formerly ClearCue AI.*
 
-**Live site:** https://clearcue.harshitkandoi.in
+RehearseTalk is an English speaking practice coach. You pick a topic, prepare for 30 seconds, speak for one to two minutes and get a report built from your own words. I build it alone. The source is private.
+
+**Live site:** https://rehearsetalk.harshitkandoi.in
 
 ![Home page](images/home-desktop.png)
 
